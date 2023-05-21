@@ -3,3 +3,5 @@
 
 # Windows
 Thumbs.db
+config.bat
+node_modules
